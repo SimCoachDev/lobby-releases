@@ -1,0 +1,20 @@
+# Lobby
+
+Tous tes jeux dans une seule liste, et une réponse à « je joue à quoi ce soir ? ».
+
+**[Télécharger Lobby pour Windows](https://github.com/SimCoachDev/lobby-releases/releases/latest/download/Lobby-Setup.exe)** (Windows 10 ou 11)
+
+- Retrouve tes jeux Steam, GOG, Epic, Game Pass et hors boutique. Tu ajoutes ceux de tes consoles.
+- Classe ce qu'il te reste à faire selon tes goûts, les notes et le temps pour finir.
+- Cherche les jaquettes, les genres et les durées.
+- Se met à jour tout seul, si tu le veux bien, et te dit ce qui change.
+
+## Au premier lancement
+
+Windows peut afficher « Windows a protégé votre ordinateur », parce que Lobby n'a pas de certificat payant. Clique sur « Informations complémentaires », puis « Exécuter quand même ».
+
+## Tes données
+
+Lobby ne demande ni compte ni mot de passe. Ta liste reste sur ton PC, chiffrée par Windows. Pour trouver une jaquette, une note ou une durée, il envoie le nom ou le numéro du jeu aux boutiques et aux bases de jeux, rien d'autre. Il demande aussi à GitHub s'il existe une version plus récente. La désinstallation te demande si tu veux garder ta liste ou tout effacer.
+
+Ce dépôt ne contient que les versions à télécharger. Lobby n'est lié ni à Valve, ni à GOG, ni à Epic Games, ni à Microsoft, Nintendo ou Sony.
