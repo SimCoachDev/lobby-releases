@@ -4,6 +4,10 @@ Tous tes jeux dans une seule liste, et une réponse à « je joue à quoi ce soi
 
 **[Télécharger Lobby pour Windows](https://github.com/SimCoachDev/lobby-releases/releases/latest/download/Lobby-Setup.exe)** (Windows 10 ou 11)
 
+[![Voir la vidéo de présentation](presentation.jpg)](https://github.com/SimCoachDev/lobby-releases/releases/download/v0.3.0/Lobby-presentation.mp4)
+
+La vidéo se télécharge (30 Mo). Elle existe aussi [en 1440p](https://github.com/SimCoachDev/lobby-releases/releases/download/v0.3.0/Lobby-presentation-1440p.mp4) (147 Mo).
+
 - Retrouve tes jeux Steam, GOG, Epic, Amazon Games, Game Pass et hors boutique. Tu ajoutes ceux de tes consoles.
 - Les lance d'un clic, depuis un seul endroit, ou du canapé à la manette.
 - S'ouvre par-dessus ton jeu d'une combinaison de touches : temps, pense-bête, rappel.
