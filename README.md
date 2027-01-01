@@ -4,20 +4,29 @@ Tous tes jeux dans une seule liste, et une réponse à « je joue à quoi ce soi
 
 **[Télécharger Lobby pour Windows](https://github.com/SimCoachDev/lobby-releases/releases/latest/download/Lobby-Setup.exe)** (Windows 10 ou 11)
 
-[![Voir la vidéo de présentation](presentation.jpg)](https://github.com/SimCoachDev/lobby-releases/releases/download/v0.3.0/Lobby-presentation.mp4)
+[![Voir la vidéo de présentation](presentation.jpg)](https://github.com/SimCoachDev/lobby-releases/releases/download/v0.9.0/Lobby-presentation.mp4)
 
-La vidéo se télécharge (30 Mo). Elle existe aussi [en 1440p](https://github.com/SimCoachDev/lobby-releases/releases/download/v0.3.0/Lobby-presentation-1440p.mp4) (147 Mo).
+La vidéo dure 5 minutes et se télécharge (53 Mo). Elle existe aussi [en 1440p](https://github.com/SimCoachDev/lobby-releases/releases/download/v0.9.0/Lobby-presentation-1440p.mp4) (164 Mo).
 
-- Retrouve tes jeux Steam, GOG, Epic, Ubisoft, Amazon Games, Game Pass et hors boutique. Tu ajoutes ceux de tes consoles.
+- Retrouve tes jeux Steam, GOG, Epic, Ubisoft, Amazon Games, itch.io, Game Pass et hors boutique. Tu ajoutes ceux de tes consoles.
 - Les lance d'un clic, depuis un seul endroit, ou dans le Salon, à la manette.
 - S'ouvre par-dessus ton jeu d'une combinaison de touches : temps, pense-bête, rappel.
 - Classe ce qu'il te reste à faire selon tes goûts, les notes et le temps pour finir.
 - Propose des nouveautés et des jeux que tu n'as pas, d'après ce que tu as aimé.
 - Suit les prix des jeux que tu vises, et te dit quand c'est le moment.
 - Range tes jeux en collections, les tiennes et d'autres remplies toutes seules.
+- Te fait un programme pour le week-end, suit ton objectif de l'année et l'ordre des sagas.
+- Garde un mot après chaque partie, et te le rend quand tu reprends le jeu des mois plus tard.
+- Parle français, anglais, espagnol et allemand.
 - Trouve le jeu que tes amis et toi avez tous.
 - Cherche les jaquettes, les genres et les durées.
 - Se met à jour tout seul, si tu le veux bien, et te dit ce qui change.
+
+![Pour toi : quoi jouer, selon tes goûts](pour-toi.jpg)
+
+![Le Salon : tout Lobby en plein écran, à la manette](salon.jpg)
+
+![La fiche d'un jeu : durées, notes, avis](fiche.jpg)
 
 ## Au premier lancement
 
