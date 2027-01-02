@@ -14,6 +14,7 @@ La vidéo dure 5 minutes et se télécharge (53 Mo). Elle existe aussi [en 1440p
 - Classe ce qu'il te reste à faire selon tes goûts, les notes et le temps pour finir.
 - Propose des nouveautés et des jeux que tu n'as pas, d'après ce que tu as aimé.
 - Suit les prix des jeux que tu vises, et te dit quand c'est le moment.
+- Montre les extensions de chaque jeu, celles que tu as et celles qu'il te manque, avec leur prix.
 - Range tes jeux en collections, les tiennes et d'autres remplies toutes seules.
 - Te fait un programme pour le week-end, suit ton objectif de l'année et l'ordre des sagas.
 - Garde un mot après chaque partie, et te le rend quand tu reprends le jeu des mois plus tard.
